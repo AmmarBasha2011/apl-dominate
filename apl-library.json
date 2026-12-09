@@ -1,20 +1,20 @@
 {
-  "name": "dominate",
-  "package": "dominate",
-  "version": "1.0.0",
-  "title": "مكتبة dominate — مكتبة dominate للغة APL للغة APL",
-  "description": "مكتبة dominate للغة APL. كلمات عربية للغة APL تلف حزمة dominate.",
-  "entry": "dominate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dominate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dominate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dominate"
+ "name": "dominate",
+ "package": "dominate",
+ "version": "1.0.0",
+ "title": "مكتبة dominate للغة APL",
+ "description": "مكتبة dominate للغة APL. كلمات عربية للغة APL تلف حزمة dominate.",
+ "entry": "dominate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dominate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dominate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dominate"
 }
