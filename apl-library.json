@@ -3,7 +3,7 @@
  "package": "dominate",
  "version": "1.0.0",
  "title": "مكتبة dominate للغة APL",
- "description": "مكتبة dominate للغة APL. كلمات عربية للغة APL تلف حزمة dominate.",
+ "description": "بناء مستندات HTML ومعالجتها بأسماء عربية: الوسوم وعناصرها الأساسية.",
  "entry": "dominate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
